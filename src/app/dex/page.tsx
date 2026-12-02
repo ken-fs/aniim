@@ -21,7 +21,7 @@ export default function DexPage() {
       <p className="mt-2 max-w-2xl text-ink-soft">
         The Aniimo Dex lists all {creatures.length} Aniimo available at global launch, with base stats from the
         in-game index. Filter by element or role, then click a creature for skills, evolutions, forms and habitats.
-        Want to know where to find one? Check the <a href="/map/" className="font-semibold text-brand underline">Aniimo map</a>.
+        Some players search for it as &quot;Aniidex&quot;. It&apos;s the same thing: one index of every creature. Want to know where to find one? Check the <a href="/map/" className="font-semibold text-brand underline">Aniimo map</a>.
       </p>
       <DexBrowser creatures={slim} elements={elements} roles={roles} />
       <AdsterraBanner slot={RECTANGLE} className="mt-10" />

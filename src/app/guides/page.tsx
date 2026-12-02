@@ -45,6 +45,12 @@ const GUIDES = [
     desc: "What the stages do to your catch rate, what crystals really cost you, and the form variants nobody mentions.",
     tag: "Later game",
   },
+  {
+    href: "/guides/floral-windmill/",
+    title: "Floral Windmill: What It Does",
+    desc: "The Epic Home furniture that makes raw materials, plus its 20% work bonus.",
+    tag: "Home",
+  },
 ];
 
 export default function GuidesIndex() {
